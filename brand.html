@@ -332,6 +332,8 @@ const brands = {
         slogan: 'A FILM FOR YOUR CAR. A HOME FOR LOVE.',
         tagline: 'PROTECT WHAT MATTERS, ENGINEER WHAT LASTS · WE MAKE SERIOUS FILM WITH EASY ENERGY',
         positioning: '源自东方「和合」哲学 · 以标志性「跃进橙」链接全球 50+ 国家与地区市场',
+        officialUrl: 'https://hhppf.com/',
+        officialLabel: '访问 H&H 全球官网 (hhppf.com) ↗',
         banner: 'assets/images/20260717/cover.jpg',
         heroImg: 'assets/images/20260717/img05.png',
         caption: 'H&H Global Flagship Identity · 适配极寒、酷热与强紫外等全球多元气候环境',
@@ -410,6 +412,7 @@ function renderBrandPage(brandKey, shouldScroll) {
                 '<div class="product-kpis">' + kpisHtml + '</div>' +
                 '<div class="product-actions">' +
                     '<a href="contact.html?subject=' + encodeURIComponent(brand.name + ' 品牌合作咨询') + '" class="btn btn-red">咨询该品牌代理政策 →</a>' +
+                    (brand.officialUrl ? '<a href="' + brand.officialUrl + '" target="_blank" rel="noopener" class="btn">' + brand.officialLabel + '</a>' : '') +
                     '<a href="product.html?id=5" class="btn">浏览配套产品线 →</a>' +
                 '</div>' +
             '</div>' +
