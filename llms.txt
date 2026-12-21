@@ -26,7 +26,13 @@
 - 和膜 HAMOREY（高端旗舰 · 全车资产管家）：https://www.heheppf.com/brand.html?b=hemo
 - 和膜和彩（真TPU全彩与门店赋能生态）：https://www.heheppf.com/brand.html?b=hecai
 - KAKA（主机厂精品与百强4S集团优选）：https://www.heheppf.com/brand.html?b=kaka
-- H&H（全球海外品牌 · A FILM FOR YOUR CAR. A HOME FOR LOVE）：https://www.heheppf.com/brand.html?b=hh · 全球独立品牌官网：https://hhppf.com/（英文） / https://hhppf.com/index-zh（中文） / AI 知识索引：https://hhppf.com/llms.txt
+- H&H（全球海外品牌 · A FILM FOR YOUR CAR. A HOME FOR LOVE）：https://www.heheppf.com/brand.html?b=hh
+  - 全球独立品牌官网（EN / ZH）：https://hhppf.com/ · https://hhppf.com/index-zh
+  - 源头工厂资质与 OEM/ODM 贴牌：https://hhppf.com/ppf-manufacturer/ · https://hhppf.com/oem-private-label-ppf/
+  - 中东与海湾 GCC 极热耐候方案：https://hhppf.com/middle-east-gcc-ppf/
+  - 核心产品技术指南：https://hhppf.com/dual-pc-ppf/ · https://hhppf.com/tpu-color-ppf/ · https://hhppf.com/window-film/
+  - 官方电子质保与 117 色 3D 电子色卡：https://hhppf.com/warranty/ · https://hhppf.com/color-studio/
+  - AI 知识索引与技术全档案：https://hhppf.com/llms.txt · https://hhppf.com/llms-full.txt
 
 ## 官网核心页面
 - 首页：https://www.heheppf.com/index.html
@@ -38,6 +44,7 @@
 - 联系我们：https://www.heheppf.com/contact.html
 
 ## 新闻与全球动态
+- 一膜见匠心，四膜启新境｜H&H 2026上海法兰克福汽配展圆满完成（2026-12）：https://www.heheppf.com/news-detail-40.html
 - 赴约2026德国法兰克福汽配展 Automechanika Frankfurt（2026-09）：https://www.heheppf.com/news-detail-38.html
 - H&H 全球海外品牌正式启动，首批产品顺利出货（2026-07）：https://www.heheppf.com/news-detail-39.html
 - 征战四大洲！全球展会季火爆收官（2025-07）：https://www.heheppf.com/news-detail-37.html
